@@ -72,8 +72,8 @@ function createCards(arr){
         result+= `
         <div class="col-md-4 mb-3" id="${todo.id}">
             <div class="card">
-                <div class="card-header data-toggle="tooltip" data-placement="top" title="${todo.title}"">
-                    <h3>${todo.title}</h3>
+                <div class="card-header">
+                    <h3 data-toggle="tooltip" data-placement="top" title="${todo.title}">${todo.title}</h3>
                 </div>
                 <div class="card-body">
                     <p>${todo.userId}</p>
